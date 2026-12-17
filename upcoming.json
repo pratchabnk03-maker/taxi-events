@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-17T18:10:17+07:00",
- "from": "2026-12-17",
- "to": "2026-12-17",
- "events": []
+ "updated": "2026-12-18T01:20:00+07:00",
+ "from": "2026-12-18",
+ "to": "2026-12-31",
+ "events": [
+  {
+   "id": "jasper-temptation-2026",
+   "name": "JASP.ER Temptation Concert",
+   "kind": "concert",
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "open": "18:00",
+   "close": "21:00",
+   "venue": "impact",
+   "place": "อิมแพ็ค อารีนา เมืองทองธานี",
+   "lat": null,
+   "lng": null,
+   "source": "https://www.archyde.com/jasp-er-temptation-concert-tickets-sell-out-for-3-shows/"
+  },
+  {
+   "id": "tattoo-colour-stadium-2026",
+   "name": "TATTOO COLOUR \"TATTOO STADIUM\"",
+   "kind": "concert",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "open": null,
+   "close": null,
+   "venue": null,
+   "place": "ราชมังคลากีฬาสถาน",
+   "lat": 13.7553,
+   "lng": 100.6226,
+   "source": "https://today.line.me/th/v3/article/wJXLvow"
+  },
+  {
+   "id": "iconsiam-countdown-2027",
+   "name": "Amazing Thailand Countdown 2027 ไอคอนสยาม",
+   "kind": "festival",
+   "start": "2026-12-27",
+   "end": "2026-12-31",
+   "open": null,
+   "close": null,
+   "venue": "icon",
+   "place": "ริเวอร์พาร์ค ไอคอนสยาม",
+   "lat": null,
+   "lng": null,
+   "source": "https://www.tatnews.org/2026/11/tat-and-iconsiam-unveil-amazing-thailand-countdown-2027-in-bangkok/"
+  },
+  {
+   "id": "centralworld-countdown-2027",
+   "name": "centralwOrld Bangkok Countdown 2027",
+   "kind": "festival",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "open": null,
+   "close": null,
+   "venue": "siam",
+   "place": "เซ็นทรัลเวิลด์",
+   "lat": null,
+   "lng": null,
+   "source": "https://www.thaipr.net/?p=3785034"
+  }
+ ]
 }

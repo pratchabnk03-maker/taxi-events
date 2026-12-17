@@ -1,9 +1,16 @@
 {
- "date": "2026-12-17",
- "updated": "2026-12-17T18:00:54+07:00",
+ "date": "2026-12-18",
+ "updated": "2026-12-18T01:20:00+07:00",
  "rain": {
   "likely": false,
-  "note": "กรมอุตุฯ คาดฝนฟ้าคะนองเพียงประมาณ 10% ของพื้นที่ กทม. คืนนี้ส่วนใหญ่ไม่มีฝน"
+  "note": "ไม่พบพยากรณ์ยืนยันของ กทม. คืนนี้ (หน้าแล้ง) โปรดเช็คเรดาร์ฝนก่อนออกรถ"
  },
- "events": []
+ "events": [
+  {
+   "venue": "impact",
+   "name": "JASP.ER Temptation Concert (อิมแพ็ค อารีนา)",
+   "endHour": 21,
+   "source": "https://www.archyde.com/jasp-er-temptation-concert-tickets-sell-out-for-3-shows/"
+  }
+ ]
 }

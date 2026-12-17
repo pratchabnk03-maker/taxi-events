@@ -38,7 +38,8 @@ places to the top of its "where to wait" list shortly before each event ends.
    - At most 12 events. An empty `events` list is fine when nothing is confirmed.
 6. Validate: `python3 -c "import json;d=json.load(open('events.json'));assert d['date']"`.
 7. Update the 14-day events database `upcoming.json` (see the next section).
-8. Validate both files, commit only `events.json` and `upcoming.json` with message `events <date>`,
+8. Update the popular-places list `hot.json` by following `HOT.md`.
+9. Validate all three files, commit only `events.json`, `upcoming.json` and `hot.json` with message `events <date>`,
    then `git pull --rebase origin main` and push to `main`.
 
 ## 14-day events database: `upcoming.json`
@@ -101,4 +102,4 @@ One line per source: how many events it gave (or "blocked / empty"), then the to
 
 ## Rules
 - Public event information only. Never add personal data, the driver's location or earnings.
-- Do not change any file other than `events.json` and `upcoming.json`.
+- Do not change any file other than `events.json`, `upcoming.json` and `hot.json`.

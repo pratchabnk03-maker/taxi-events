@@ -1,4 +1,18 @@
 {
- "updated": "2026-12-18T01:40:00+07:00",
- "places": []
+ "updated": "2026-12-18T01:50:00+07:00",
+ "places": [
+  {
+   "id": "jeh-o-chula",
+   "name": "เจ๊โอว จุฬาฯ",
+   "kind": "food",
+   "lat": 13.74254,
+   "lng": 100.52251,
+   "area": "สามย่าน จุฬาฯ กรุงเทพฯ",
+   "open": "17:00",
+   "close": "01:00",
+   "why": "ร้านเปิดดึกที่ได้ป้ายมิชลิน Bib Gourmand",
+   "seen": "2026-12-18",
+   "source": "https://guide.michelin.com/th/en/article/michelin-guide-ceremony/bib-gourmand-thailand-2026"
+  }
+ ]
 }

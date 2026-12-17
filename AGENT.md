@@ -50,7 +50,7 @@ hour before its crowd leaves. Cover **today through today + 13 days**.
 ### Sources: open every one of these each day
 | Source | How to read it |
 |---|---|
-| allthaievent.com | Open `https://allthaievent.com/dailyevents/YYYY-MM-DD/` for each of the 14 dates (plain HTML, best source). Open an event page `https://allthaievent.com/event/<id>/` when you need its venue or time. |
+| allthaievent.com | A GitHub job (`tools/seed_allthaievent.py`, 16:30 daily) already merges this site into `upcoming.json` because the AI's network may block it; keep its `ate-*` entries. Still try: open `https://allthaievent.com/dailyevents/YYYY-MM-DD/` for each of the 14 dates (plain HTML, best source). Open an event page `https://allthaievent.com/event/<id>/` when you need its venue or time. |
 | impact.co.th | `https://www.impact.co.th/en/visitors/event-calendar` and the event pages it links (IMPACT Arena, Challenger, Exhibition Center, Thunder Dome). |
 | thailandexhibition.com | The page is built by JavaScript and may come back empty. Try `https://www.thailandexhibition.com/`, then fall back to WebSearch `site:thailandexhibition.com งานแสดงสินค้า <month> 2569`. |
 | thaiticketmajor.com | Usually blocks bots (403). Use WebSearch `site:thaiticketmajor.com คอนเสิร์ต <month> 2569` and `thaiticketmajor concert Bangkok <month> 2026`; read the result snippets or the artist/venue news page they point to. |

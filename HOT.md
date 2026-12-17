@@ -19,7 +19,10 @@ tourist towns (Pattaya, Hua Hin, Chiang Mai, Khon Kaen, Korat, Ayutthaya, Kancha
    `python3 -c "import json;d=json.load(open('places.json'));print([r for r in d['p'] if 'NAME' in r[0]])"`.
    Try the Thai and English names and a shorter form.
 2. Else use coordinates printed on the source page or its map link.
-3. Else leave the place out. A wrong pin sends the driver to the wrong street.
+3. Else still add it with `"lat": null, "lng": null`, a precise `area` (soi / road / district, province) and,
+   if known, `"name_en"`. A GitHub job runs at 18:00 and pins it with OpenStreetMap only when the match is
+   certain; the app hides places without a pin. Remove unpinned entries older than 7 days.
+   Never type coordinates yourself. A wrong pin sends the driver to the wrong street.
 
 ## File shape (UTF-8, valid JSON, at most 150 places)
 ```json

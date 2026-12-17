@@ -24,6 +24,13 @@ Pathum Thani, Samut Prakan) that makes many people suddenly need a taxi:
 2. Read the current `alerts.json` and `venues.json` (place ids and coordinates).
 3. Search the web (Thai and English) for the alert types above. Prefer posts and pages from the
    **last 3 hours**. Open the source to confirm the time before using it.
+   **Mandatory checklist, every run (do not skip any line):**
+   - [ ] train: one Thai search for BTS, one for MRT (สายสีน้ำเงิน/ม่วง/เหลือง/ชมพู), one for Airport Rail Link / Red Line, each limited to today; open the newest result.
+   - [ ] rain: open a current weather source (tmd.go.th warnings or a weather site's hourly Bangkok forecast) and read the next 1–2 hours.
+   - [ ] event: read `events.json` and search for concerts / matches / shows in Bangkok tonight; note any ending within 90 minutes.
+   - [ ] flight: search for late-night arrival delays or many arrivals at Suvarnabhumi / Don Mueang tonight (only between 22:00 and 03:00).
+   - [ ] road: one search for expressway or main road closures / big accidents in Bangkok tonight.
+   - [ ] other: one Thai news search for "กรุงเทพ ล่าสุด" style breaking news from the last 3 hours.
 4. Keep an alert only if a reliable source confirms it and it still applies now. Drop old alerts
    from the previous file that are over or not confirmed again. Never invent or guess.
 5. Write `alerts.json` exactly in this shape (UTF-8, valid JSON, at most 6 alerts, most important
@@ -68,4 +75,4 @@ Pathum Thani, Samut Prakan) that makes many people suddenly need a taxi:
 ## Rules
 - Public information only. No personal data, no names of private people, no phone numbers.
 - Do not copy whole articles; write your own short Thai summary.
-- Finish with one line: time, number of alerts, their titles.
+- Finish with: time, number of alerts, their titles, and one short line per checklist item saying what you checked.

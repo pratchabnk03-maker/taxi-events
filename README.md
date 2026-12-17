@@ -8,3 +8,6 @@ scheduled Claude task. Read by the "ผู้ช่วยแท็กซี่" 
 - `AGENT.md` – instructions for the daily update task
 
 Contains public event information only.
+
+## Hourly live alerts
+`alerts.json` is refreshed every hour from 18:00 to 03:00 (Bangkok) by a cloud task following `ALERTS.md`: train disruptions, heavy rain, crowds leaving events, late arrival waves, road closures.

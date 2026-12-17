@@ -41,3 +41,13 @@ tourist towns (Pattaya, Hua Hin, Chiang Mai, Khon Kaen, Korat, Ayutthaya, Kancha
 - Add 5–20 new or refreshed places per day; quality over quantity.
 - Validate with `python3 -c "import json;d=json.load(open('hot.json',encoding='utf-8'));assert len(d['places'])<=150"`.
 - Public business information only. No private people, no personal data.
+
+## Minimum effort every run (do not stop early)
+Run **at least 8 different searches** before deciding there is nothing to add, for example:
+1. `ร้านดัง คนต่อคิว กรุงเทพ <เดือน> <ปี>`  2. `ร้านเปิดใหม่ ไวรัล TikTok กรุงเทพ`
+3. `Wongnai Users' Choice <ปี>`  4. `Michelin Bib Gourmand Bangkok <year>` / `มิชลิน สตรีทฟู้ด กรุงเทพ`
+5. `rooftop bar Bangkok new <year>` / `Time Out Bangkok best bars`  6. `ร้านอาหารเปิดดึก กรุงเทพ ไวรัล` / `ร้านข้าวต้ม โต้รุ่ง ดัง`
+7. `ตลาดนัดกลางคืน เปิดใหม่ <ปี>`  8. one provincial city per day, rotating (Pattaya, Chiang Mai, Hua Hin, Khon Kaen, Korat, Phuket ...).
+For every name you find, search `places.json` case-insensitively with the Thai name, the English name and
+a short core word (e.g. `Jay Fai`, `เจ๊ไฝ`). Use those coordinates when one match is clearly the same
+place (same area). Report how many names you found and how many you could place on the map.

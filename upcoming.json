@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50:00+07:00",
+ "updated": "2026-12-18T01:40:00+07:00",
  "from": "2026-12-18",
  "to": "2026-12-31",
  "events": [
@@ -114,6 +114,20 @@
    "lat": 13.7553,
    "lng": 100.6226,
    "source": "https://today.line.me/th/v3/article/wJXLvow"
+  },
+  {
+   "id": "yamashita-dreaming-2026",
+   "name": "Tomohisa Yamashita Dreaming Tour 2026",
+   "kind": "concert",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "open": "19:00",
+   "close": "22:00",
+   "venue": null,
+   "place": "ยูเนี่ยน ฮอลล์ (ยูเนี่ยน มอลล์ ลาดพร้าว)",
+   "lat": 13.81357,
+   "lng": 100.56191,
+   "source": "https://www.sanook.com/music/2476597/"
   },
   {
    "id": "ate-50123",

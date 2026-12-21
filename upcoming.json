@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T18:18:58+07:00",
- "from": "2026-12-20",
+ "updated": "2026-12-21T10:30:00+07:00",
+ "from": "2026-12-21",
  "to": "2027-01-02",
  "events": [
   {
@@ -46,20 +46,6 @@
    "source": "https://allthaievent.com/event/50132/"
   },
   {
-   "id": "ate-50100",
-   "name": "Thaiwatsadu x BnB Home Grand Sale 2026",
-   "kind": "expo",
-   "start": "2026-12-11",
-   "end": "2026-12-20",
-   "open": null,
-   "close": null,
-   "venue": "qsncc",
-   "place": "ศูนย์การประชุมแห่งชาติสิริกิติ์",
-   "lat": null,
-   "lng": null,
-   "source": "https://allthaievent.com/event/50100/"
-  },
-  {
    "id": "ate-50155",
    "name": "WEDNESDAY MERRY HOME ALOOOOOONE",
    "kind": "other",
@@ -72,20 +58,6 @@
    "lat": null,
    "lng": null,
    "source": "https://allthaievent.com/event/50155/"
-  },
-  {
-   "id": "jasper-temptation-2026",
-   "name": "JASP.ER Temptation Concert",
-   "kind": "concert",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "open": "18:00",
-   "close": "21:00",
-   "venue": "impact",
-   "place": "อิมแพ็ค อารีนา เมืองทองธานี",
-   "lat": null,
-   "lng": null,
-   "source": "https://www.archyde.com/jasp-er-temptation-concert-tickets-sell-out-for-3-shows/"
   },
   {
    "id": "ate-50125",

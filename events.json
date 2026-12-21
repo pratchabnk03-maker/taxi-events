@@ -1,16 +1,16 @@
 {
- "date": "2026-12-18",
- "updated": "2026-12-18T01:40:00+07:00",
+ "date": "2026-12-21",
+ "updated": "2026-12-21T10:30:00+07:00",
  "rain": {
   "likely": false,
-  "note": "ยังหาพยากรณ์ฝนของคืนนี้ที่ยืนยันได้ไม่พบ โปรดเช็คเรดาร์ก่อนออกรถ"
+  "note": "หาพยากรณ์ฝนกรุงเทพคืนนี้ที่ยืนยันได้ไม่พบ (รายงาน กรมอุตุฯ ช่วง 20-21 ธ.ค. ระบุอากาศเย็นลงและลมแรง) โปรดเช็กเรดาร์ก่อนออกรถ"
  },
  "events": [
   {
    "venue": "impact",
-   "name": "JASP.ER Temptation Concert (อิมแพ็ค อารีนา)",
+   "name": "OTOP City 2026",
    "endHour": 21,
-   "source": "https://www.archyde.com/jasp-er-temptation-concert-tickets-sell-out-for-3-shows/"
+   "source": "https://allthaievent.com/event/50125/"
   }
  ]
 }

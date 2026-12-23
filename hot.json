@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-21T10:30:00+07:00",
- "places": [
-  {
-   "id": "jeh-o-chula",
-   "name": "เจ๊โอว จุฬาฯ",
-   "kind": "food",
-   "lat": 13.74254,
-   "lng": 100.52251,
-   "area": "สามย่าน จุฬาฯ กรุงเทพฯ",
-   "open": "17:00",
-   "close": "01:00",
-   "why": "ร้านเปิดดึกที่ได้ป้ายมิชลิน Bib Gourmand",
-   "seen": "2026-12-21",
-   "source": "https://www.timeout.com/bangkok/restaurants/late-night-restaurants-in-bangkok"
-  },
-  {
-   "id": "save-one-go-bangna",
-   "name": "ตลาดเซฟวันโก บางนา",
-   "name_en": "Save One Go Bangna",
-   "kind": "market",
-   "lat": null,
-   "lng": null,
-   "area": "บางนา กรุงเทพฯ",
-   "open": null,
-   "close": null,
-   "why": "ตลาดนัดกลางคืนไลฟ์สไตล์ที่ไวรัลจากอินฟลูเอนเซอร์ คนแห่เช็กอินจนรถติด",
-   "seen": "2026-12-21",
-   "source": "https://www.thairath.co.th/money/business_marketing/trends/2911685"
-  }
- ]
+  "updated": "2026-12-23T17:00:00+07:00",
+  "places": [
+    {
+      "id": "jeh-o-chula",
+      "name": "เจ๊โอว จุฬาฯ",
+      "kind": "food",
+      "lat": 13.74254,
+      "lng": 100.52251,
+      "area": "สามย่าน จุฬาฯ กรุงเทพฯ",
+      "open": "17:00",
+      "close": "01:00",
+      "why": "ร้านเปิดดึกที่ได้ป้ายมิชลิน Bib Gourmand",
+      "seen": "2026-12-21",
+      "source": "https://www.timeout.com/bangkok/restaurants/late-night-restaurants-in-bangkok"
+    },
+    {
+      "id": "save-one-go-bangna",
+      "name": "ตลาดเซฟวันโก บางนา",
+      "name_en": "Save One Go Bangna",
+      "kind": "market",
+      "lat": null,
+      "lng": null,
+      "area": "บางนา กรุงเทพฯ",
+      "open": null,
+      "close": null,
+      "why": "ตลาดนัดกลางคืนไลฟ์สไตล์ที่ไวรัลจากอินฟลูเอนเซอร์ คนแห่เช็กอินจนรถติด",
+      "seen": "2026-12-21",
+      "source": "https://www.thairath.co.th/money/business_marketing/trends/2911685"
+    }
+  ]
 }

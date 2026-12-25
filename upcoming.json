@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:30:00+07:00",
+ "updated": "2026-12-25T17:12:58+07:00",
  "from": "2026-12-25",
  "to": "2027-01-07",
  "events": [
@@ -116,18 +116,18 @@
    "source": "https://allthaievent.com/event/50138/"
   },
   {
-   "id": "siam-paragon-magical-countdown-2027",
-   "name": "Siam Paragon Magical Countdown 2027",
-   "kind": "festival",
-   "start": "2026-12-21",
-   "end": "2026-12-31",
+   "id": "ate-50130",
+   "name": "Thailand Coffee Fest ‘Year End’ 2026",
+   "kind": "other",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
    "open": null,
    "close": null,
-   "venue": "siam",
-   "place": "สยามพารากอน",
+   "venue": "qsncc",
+   "place": "ศูนย์การประชุมแห่งชาติสิริกิติ์",
    "lat": null,
    "lng": null,
-   "source": "https://www.tatnews.org/2026/12/thailand-countdown-2027-lights-up-cities-and-coastlines-nationwide/"
+   "source": "https://allthaievent.com/event/50130/"
   },
   {
    "id": "ate-50129",
@@ -142,20 +142,6 @@
    "lat": null,
    "lng": null,
    "source": "https://allthaievent.com/event/50129/"
-  },
-  {
-   "id": "ate-50130",
-   "name": "Thailand Coffee Fest ‘Year End’ 2026",
-   "kind": "other",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "open": null,
-   "close": null,
-   "venue": "qsncc",
-   "place": "ศูนย์การประชุมแห่งชาติสิริกิติ์",
-   "lat": null,
-   "lng": null,
-   "source": "https://allthaievent.com/event/50130/"
   },
   {
    "id": "ate-50101",

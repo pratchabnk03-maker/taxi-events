@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:00:00+07:00",
+ "updated": "2026-12-25T10:30:00+07:00",
  "places": [
   {
    "id": "jeh-o-chula",
@@ -27,6 +27,20 @@
    "why": "ตลาดนัดกลางคืนไลฟ์สไตล์ที่ไวรัลจากอินฟลูเอนเซอร์ คนแห่เช็กอินจนรถติด",
    "seen": "2026-12-21",
    "source": "https://www.thairath.co.th/money/business_marketing/trends/2911685"
+  },
+  {
+   "id": "taitaan-tempo-time-donmueang",
+   "name": "ไททาน และ TEMPO TIME Cafe ดอนเมือง",
+   "name_en": "TAITAAN Thai Table and Bar / TEMPO TIME Cafe",
+   "kind": "food",
+   "lat": null,
+   "lng": null,
+   "area": "ซอยเทิดราชัน 7 ดอนเมือง กรุงเทพฯ",
+   "open": null,
+   "close": null,
+   "why": "ร้านอาหารและคาเฟ่แลนด์มาร์กใหม่ เปิดตัว 19 ธ.ค. อินฟลูเอนเซอร์มาเช็กอินคนพูดถึงมาก",
+   "seen": "2026-12-25",
+   "source": "https://www.dailynews.co.th/news/6458177/"
   }
  ]
 }

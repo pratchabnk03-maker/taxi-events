@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "updated": "2026-12-24T17:00:00+07:00",
+  "date": "2026-12-25",
+  "updated": "2026-12-25T10:30:00+07:00",
   "rain": {
     "likely": false,
     "note": "ไม่พบพยากรณ์ฝนคืนนี้ที่ยืนยันได้ ช่วงนี้เป็นหน้าหนาว ฝนน่าจะน้อย โปรดเช็กเรดาร์ก่อนออกรถ"
@@ -13,11 +13,17 @@
       "source": "https://allthaievent.com/event/50125/"
     },
     {
+      "venue": "bitec",
+      "name": "GON’S CHRISTMAS GARDEN",
+      "endHour": 22,
+      "source": "https://allthaievent.com/event/50123/"
+    },
+    {
       "venue": null,
       "place": "คิง เพาเวอร์ รางน้ำ",
       "lat": 13.7599,
       "lng": 100.53794,
-      "name": "Chang Live Park: Christmas Eve Celebration คอนเสิร์ตโอ๊ต ปราโมทย์ 19:00",
+      "name": "Chang Live Park: King Power Celebration 2027 คอนเสิร์ตนนท์ ธนนท์",
       "endHour": 22,
       "source": "https://www.thaipr.net/life/3789301"
     }

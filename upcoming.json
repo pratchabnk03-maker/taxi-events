@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:00:50+07:00",
+ "updated": "2026-12-26T17:05:00+07:00",
  "from": "2026-12-26",
  "to": "2027-01-08",
  "events": [
@@ -93,8 +93,8 @@
    "kind": "festival",
    "start": "2026-12-21",
    "end": "2026-12-31",
-   "open": null,
-   "close": null,
+   "open": "17:30",
+   "close": "00:30",
    "venue": "siam",
    "place": "เซ็นทรัลเวิลด์",
    "lat": null,
@@ -135,8 +135,8 @@
    "kind": "festival",
    "start": "2026-12-27",
    "end": "2026-12-31",
-   "open": null,
-   "close": null,
+   "open": "17:00",
+   "close": "00:30",
    "venue": "icon",
    "place": "ไอคอนสยาม",
    "lat": null,

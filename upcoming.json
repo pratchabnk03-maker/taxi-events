@@ -1,22 +1,8 @@
 {
- "updated": "2026-12-25T18:28:56+07:00",
- "from": "2026-12-25",
- "to": "2027-01-07",
+ "updated": "2026-12-26T17:00:50+07:00",
+ "from": "2026-12-26",
+ "to": "2027-01-08",
  "events": [
-  {
-   "id": "ate-50074",
-   "name": "ICONSIAM Bangkok Illumination 2026 Presented by True5G",
-   "kind": "festival",
-   "start": "2026-11-01",
-   "end": "2026-12-25",
-   "open": null,
-   "close": null,
-   "venue": "icon",
-   "place": "ไอคอนสยาม",
-   "lat": null,
-   "lng": null,
-   "source": "https://allthaievent.com/event/50074/"
-  },
   {
    "id": "ate-50107",
    "name": "Disney Pixar A Celebration of Wonders at centralwOrld",

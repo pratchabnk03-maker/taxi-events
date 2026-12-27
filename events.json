@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "updated": "2026-12-26T17:05:00+07:00",
+  "date": "2026-12-27",
+  "updated": "2026-12-27T10:10:00+07:00",
   "rain": {
     "likely": false,
     "note": "ไม่พบพยากรณ์ฝนคืนนี้ที่ยืนยันได้ ช่วงนี้เป็นหน้าหนาว ฝนน่าจะน้อย โปรดเช็กเรดาร์ก่อนออกรถ"
@@ -8,13 +8,13 @@
   "events": [
     {
       "venue": "impact",
-      "name": "OTOP City 2026",
+      "name": "OTOP City 2026 (วันสุดท้าย)",
       "endHour": 21,
       "source": "https://allthaievent.com/event/50125/"
     },
     {
       "venue": "bitec",
-      "name": "GON’S CHRISTMAS GARDEN",
+      "name": "GON’S CHRISTMAS GARDEN (วันสุดท้าย)",
       "endHour": 22,
       "source": "https://allthaievent.com/event/50123/"
     },
@@ -26,12 +26,6 @@
       "name": "Chang Live Park: King Power Celebration 2027",
       "endHour": 22,
       "source": "https://www.thaipr.net/life/3789301"
-    },
-    {
-      "venue": "siam",
-      "name": "centralwOrld Bangkok Countdown 2027",
-      "endHour": 0,
-      "source": "https://www.thaipr.net/?p=3785034"
     }
   ]
 }

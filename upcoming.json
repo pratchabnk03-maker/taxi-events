@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T18:19:36+07:00",
- "from": "2026-12-26",
- "to": "2027-01-08",
+ "updated": "2026-12-27T10:10:00+07:00",
+ "from": "2026-12-27",
+ "to": "2027-01-09",
  "events": [
   {
    "id": "ate-50107",
@@ -128,6 +128,20 @@
    "lat": null,
    "lng": null,
    "source": "https://allthaievent.com/event/50129/"
+  },
+  {
+   "id": "siam-square-countdown-2027",
+   "name": "Siam Square Countdown Party 2027",
+   "kind": "festival",
+   "start": "2026-12-24",
+   "end": "2027-01-03",
+   "open": null,
+   "close": null,
+   "venue": "siam",
+   "place": "สยามสแควร์",
+   "lat": null,
+   "lng": null,
+   "source": "https://www.nationthailand.com/thailand/bangkok/40075070"
   },
   {
    "id": "ate-50101",

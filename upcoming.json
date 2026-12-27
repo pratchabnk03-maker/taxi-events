@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:10:00+07:00",
+ "updated": "2026-12-27T18:28:06+07:00",
  "from": "2026-12-27",
  "to": "2027-01-09",
  "events": [
@@ -102,6 +102,20 @@
    "source": "https://allthaievent.com/event/50138/"
   },
   {
+   "id": "siam-square-countdown-2027",
+   "name": "Siam Square Countdown Party 2027",
+   "kind": "festival",
+   "start": "2026-12-24",
+   "end": "2027-01-03",
+   "open": null,
+   "close": null,
+   "venue": "siam",
+   "place": "สยามสแควร์",
+   "lat": null,
+   "lng": null,
+   "source": "https://www.nationthailand.com/thailand/bangkok/40075070"
+  },
+  {
    "id": "ate-50130",
    "name": "Thailand Coffee Fest ‘Year End’ 2026",
    "kind": "other",
@@ -130,20 +144,6 @@
    "source": "https://allthaievent.com/event/50129/"
   },
   {
-   "id": "siam-square-countdown-2027",
-   "name": "Siam Square Countdown Party 2027",
-   "kind": "festival",
-   "start": "2026-12-24",
-   "end": "2027-01-03",
-   "open": null,
-   "close": null,
-   "venue": "siam",
-   "place": "สยามสแควร์",
-   "lat": null,
-   "lng": null,
-   "source": "https://www.nationthailand.com/thailand/bangkok/40075070"
-  },
-  {
    "id": "ate-50101",
    "name": "Amazing Thailand Countdown 2027",
    "kind": "festival",
@@ -170,6 +170,20 @@
    "lat": null,
    "lng": null,
    "source": "https://www.thaipr.net/?p=3785034"
+  },
+  {
+   "id": "ate-60017",
+   "name": "MUTEYOU : MOVE GROOVE RUN",
+   "kind": "other",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "open": "07:45",
+   "close": "08:45",
+   "venue": "jj",
+   "place": "สวนจตุจักร กรุงเทพฯ",
+   "lat": null,
+   "lng": null,
+   "source": "https://allthaievent.com/event/60017/"
   }
  ]
 }

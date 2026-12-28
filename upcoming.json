@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T18:28:06+07:00",
- "from": "2026-12-27",
- "to": "2027-01-09",
+ "updated": "2026-12-28T10:30:00+07:00",
+ "from": "2026-12-28",
+ "to": "2027-01-10",
  "events": [
   {
    "id": "ate-50107",
@@ -16,20 +16,6 @@
    "lat": null,
    "lng": null,
    "source": "https://allthaievent.com/event/50107/"
-  },
-  {
-   "id": "chang-live-park-king-power-2027",
-   "name": "Chang Live Park presents King Power Celebration 2027",
-   "kind": "festival",
-   "start": "2026-11-19",
-   "end": "2026-12-27",
-   "open": "18:00",
-   "close": "22:00",
-   "venue": null,
-   "place": "คิง เพาเวอร์ รางน้ำ",
-   "lat": 13.7599,
-   "lng": 100.53794,
-   "source": "https://www.thaipr.net/life/3789301"
   },
   {
    "id": "ate-50132",
@@ -60,34 +46,6 @@
    "source": "https://allthaievent.com/event/50155/"
   },
   {
-   "id": "ate-50125",
-   "name": "OTOP City 2026",
-   "kind": "expo",
-   "start": "2026-12-19",
-   "end": "2026-12-27",
-   "open": "10:00",
-   "close": "21:00",
-   "venue": "impact",
-   "place": "อิมแพ็ค เมืองทองธานี",
-   "lat": null,
-   "lng": null,
-   "source": "https://allthaievent.com/event/50125/"
-  },
-  {
-   "id": "ate-50123",
-   "name": "GON’S CHRISTMAS GARDEN",
-   "kind": "other",
-   "start": "2026-12-21",
-   "end": "2026-12-27",
-   "open": "16:00",
-   "close": "22:00",
-   "venue": "bitec",
-   "place": "ไบเทค บางนา",
-   "lat": null,
-   "lng": null,
-   "source": "https://allthaievent.com/event/50123/"
-  },
-  {
    "id": "ate-50138",
    "name": "centralwOrld Bangkok Countdown 2027 – The Original",
    "kind": "festival",
@@ -116,34 +74,6 @@
    "source": "https://www.nationthailand.com/thailand/bangkok/40075070"
   },
   {
-   "id": "ate-50130",
-   "name": "Thailand Coffee Fest ‘Year End’ 2026",
-   "kind": "other",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "open": null,
-   "close": null,
-   "venue": "qsncc",
-   "place": "ศูนย์การประชุมแห่งชาติสิริกิติ์",
-   "lat": null,
-   "lng": null,
-   "source": "https://allthaievent.com/event/50130/"
-  },
-  {
-   "id": "ate-50129",
-   "name": "Thailand Rice Fest 2026 : New Rice",
-   "kind": "other",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "open": null,
-   "close": null,
-   "venue": "qsncc",
-   "place": "ศูนย์การประชุมแห่งชาติสิริกิติ์",
-   "lat": null,
-   "lng": null,
-   "source": "https://allthaievent.com/event/50129/"
-  },
-  {
    "id": "ate-50101",
    "name": "Amazing Thailand Countdown 2027",
    "kind": "festival",
@@ -156,6 +86,34 @@
    "lat": null,
    "lng": null,
    "source": "https://allthaievent.com/event/50101/"
+  },
+  {
+   "id": "changchui-fest-countdown-2027",
+   "name": "ChangChui FEST: Countdown 2027",
+   "kind": "festival",
+   "start": "2026-12-27",
+   "end": "2026-12-31",
+   "open": null,
+   "close": null,
+   "venue": "samyan",
+   "place": "สามย่านมิตรทาวน์",
+   "lat": null,
+   "lng": null,
+   "source": "https://www.nationthailand.com/news/tourism/40075030"
+  },
+  {
+   "id": "amazing-thailand-countdown-wat-arun-2027",
+   "name": "Amazing Thailand Countdown @Wat Arun 2027",
+   "kind": "festival",
+   "start": "2026-12-29",
+   "end": "2027-01-01",
+   "open": null,
+   "close": null,
+   "venue": null,
+   "place": "วัดอรุณราชวราราม",
+   "lat": 13.74382,
+   "lng": 100.48849,
+   "source": "https://www.nationthailand.com/news/tourism/40075042"
   },
   {
    "id": "centralworld-countdown-2027",

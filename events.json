@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "updated": "2026-12-29T17:00:00+07:00",
+ "date": "2026-12-30",
+ "updated": "2026-12-30T17:00:00+07:00",
  "rain": {
   "likely": false,
   "note": "ไม่พบพยากรณ์ฝนคืนนี้ที่ยืนยันได้ ช่วงนี้เป็นหน้าหนาว ฝนน่าจะน้อย โปรดเช็กเรดาร์ก่อนออกรถ"
@@ -8,13 +8,19 @@
  "events": [
   {
    "venue": "siam",
-   "name": "เซ็นทรัลเวิลด์ บางกอก เคานต์ดาวน์ 2027",
+   "name": "สยามพารากอน เคานต์ดาวน์ 2027",
+   "endHour": 0,
+   "source": "https://www.nationthailand.com/news/tourism/40075030"
+  },
+  {
+   "venue": "samyan",
+   "name": "ChangChui FEST: Countdown 2027",
    "endHour": 0,
    "source": "https://www.nationthailand.com/news/tourism/40075030"
   },
   {
    "venue": "siam",
-   "name": "สยามพารากอน เคานต์ดาวน์ 2027",
+   "name": "เซ็นทรัลเวิลด์ บางกอก เคานต์ดาวน์ 2027",
    "endHour": 0,
    "source": "https://www.nationthailand.com/news/tourism/40075030"
   }

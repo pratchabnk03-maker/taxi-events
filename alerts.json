@@ -1,31 +1,4 @@
 {
- "updated": "2027-01-01T00:08:00+07:00",
- "alerts": [
-  {
-   "id": "event-siam-countdown-2026-12-31",
-   "type": "event",
-   "level": 2,
-   "title": "เคานต์ดาวน์สยาม/เซ็นทรัลเวิลด์ คนทยอยกลับหลังเที่ยงคืน",
-   "detail": "งานเคานต์ดาวน์ 2027 ย่านสยาม-เซ็นทรัลเวิลด์ เลิกราวเที่ยงคืน คาดมีผู้โดยสารรอรถจำนวนมากช่วง 00:00–01:30",
-   "venue": "siam",
-   "place": "สยาม / เซ็นทรัลเวิลด์",
-   "lat": 13.7466,
-   "lng": 100.5393,
-   "until": "2027-01-01T01:30:00+07:00",
-   "source": "https://www.nationthailand.com/news/tourism/40075030"
-  },
-  {
-   "id": "event-icon-countdown-2026-12-31",
-   "type": "event",
-   "level": 2,
-   "title": "เคานต์ดาวน์ไอคอนสยาม พลุริมเจ้าพระยา",
-   "detail": "Amazing Thailand Countdown 2027 ที่ไอคอนสยาม เลิกหลังพลุเที่ยงคืน คาดมีคนรอแท็กซี่จำนวนมากช่วง 00:00–01:30",
-   "venue": "icon",
-   "place": "ไอคอนสยาม",
-   "lat": 13.7266,
-   "lng": 100.5106,
-   "until": "2027-01-01T01:30:00+07:00",
-   "source": "https://www.timeout.com/bangkok/things-to-do/ring-in-2027-with-treasure-nene-royal-milli-and-spectacular-riverside-fireworks"
-  }
- ]
+ "updated": "2027-01-01T01:04:07+07:00",
+ "alerts": []
 }

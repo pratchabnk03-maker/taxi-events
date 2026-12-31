@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T18:30:47+07:00",
- "from": "2026-12-30",
- "to": "2027-01-12",
+ "updated": "2026-12-31T17:00:00+07:00",
+ "from": "2026-12-31",
+ "to": "2027-01-13",
  "events": [
   {
    "id": "ate-50107",
@@ -75,12 +75,12 @@
   },
   {
    "id": "ate-50101",
-   "name": "Amazing Thailand Countdown 2027",
+   "name": "Amazing Thailand Countdown 2027 (TREASURE 31 ธ.ค.)",
    "kind": "festival",
    "start": "2026-12-27",
    "end": "2026-12-31",
    "open": null,
-   "close": null,
+   "close": "00:30",
    "venue": "icon",
    "place": "ไอคอนสยาม",
    "lat": null,

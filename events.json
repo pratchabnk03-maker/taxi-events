@@ -1,43 +1,9 @@
 {
- "date": "2026-12-31",
- "updated": "2026-12-31T17:00:00+07:00",
+ "date": "2027-01-01",
+ "updated": "2027-01-01T10:30:00+07:00",
  "rain": {
   "likely": false,
-  "note": "ไม่พบพยากรณ์ฝนวันนี้ที่ยืนยันได้ ช่วงนี้เป็นหน้าหนาว ฝนน่าจะน้อย แต่คืนเคาต์ดาวน์รถติดหนัก โปรดเช็กเรดาร์ก่อนออกรถ"
+  "note": "ไม่พบพยากรณ์ฝนคืนนี้ที่ยืนยันได้ ช่วงนี้เป็นหน้าหนาว ฝนน่าจะน้อย โปรดเช็กเรดาร์ก่อนออกรถ"
  },
- "events": [
-  {
-   "venue": "siam",
-   "name": "สยามพารากอน เคานต์ดาวน์ 2027",
-   "endHour": 0,
-   "source": "https://www.nationthailand.com/news/tourism/40075030"
-  },
-  {
-   "venue": "samyan",
-   "name": "ChangChui FEST: Countdown 2027",
-   "endHour": 0,
-   "source": "https://www.nationthailand.com/news/tourism/40075030"
-  },
-  {
-   "venue": "siam",
-   "name": "เซ็นทรัลเวิลด์ บางกอก เคานต์ดาวน์ 2027",
-   "endHour": 0,
-   "source": "https://www.nationthailand.com/news/tourism/40075030"
-  },
-  {
-   "venue": "icon",
-   "name": "Amazing Thailand Countdown 2027 ไอคอนสยาม (TREASURE, พลุริมเจ้าพระยา)",
-   "endHour": 0,
-   "source": "https://www.timeout.com/bangkok/things-to-do/ring-in-2027-with-treasure-nene-royal-milli-and-spectacular-riverside-fireworks"
-  },
-  {
-   "venue": null,
-   "place": "วัดอรุณราชวราราม",
-   "lat": 13.74382,
-   "lng": 100.48849,
-   "name": "Amazing Thailand Countdown @Wat Arun 2027",
-   "endHour": 0,
-   "source": "https://www.nationthailand.com/news/tourism/40075042"
-  }
- ]
+ "events": []
 }

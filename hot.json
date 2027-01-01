@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:00:00+07:00",
+ "updated": "2027-01-01T10:30:00+07:00",
  "places": [
   {
    "id": "jeh-o-chula",
@@ -41,6 +41,19 @@
    "why": "ร้านอาหารและคาเฟ่แลนด์มาร์กใหม่ เปิดตัว 19 ธ.ค. อินฟลูเอนเซอร์มาเช็กอินคนพูดถึงมาก",
    "seen": "2026-12-30",
    "source": "https://www.dailynews.co.th/news/6458177/"
+  },
+  {
+   "id": "somyot-khaotom-chokchai4",
+   "name": "สมยศ ข้าวต้มรอบดึก",
+   "kind": "food",
+   "lat": null,
+   "lng": null,
+   "area": "โชคชัย 4 ซอย 72 ลาดพร้าว กรุงเทพฯ",
+   "open": "16:00",
+   "close": null,
+   "why": "ร้านข้าวต้มเปิดช่วงเย็นถึงดึก ติดรางวัล LINE MAN Wongnai Users' Choice 2026",
+   "seen": "2027-01-01",
+   "source": "https://www.wongnai.com/users-choice?regions=9681"
   }
  ]
 }

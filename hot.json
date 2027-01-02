@@ -1,73 +1,74 @@
 {
-  "updated": "2027-01-02T17:10:00+07:00",
-  "places": [
-    {
-      "id": "jeh-o-chula",
-      "name": "เจ๊โอว จุฬาฯ",
-      "kind": "food",
-      "lat": 13.74254,
-      "lng": 100.52251,
-      "area": "สามย่าน จุฬาฯ กรุงเทพฯ",
-      "open": "17:00",
-      "close": "01:00",
-      "why": "ร้านเปิดดึกที่ได้ป้ายมิชลิน Bib Gourmand",
-      "seen": "2026-12-21",
-      "source": "https://www.timeout.com/bangkok/restaurants/late-night-restaurants-in-bangkok"
-    },
-    {
-      "id": "save-one-go-bangna",
-      "name": "ตลาดเซฟวันโก บางนา",
-      "name_en": "Save One Go Bangna",
-      "kind": "market",
-      "lat": null,
-      "lng": null,
-      "area": "บางนา กรุงเทพฯ",
-      "open": null,
-      "close": null,
-      "why": "ตลาดนัดกลางคืนไลฟ์สไตล์ที่ไวรัลจากอินฟลูเอนเซอร์ คนแห่เช็กอินจนรถติด",
-      "seen": "2026-12-21",
-      "source": "https://www.thairath.co.th/money/business_marketing/trends/2911685"
-    },
-    {
-      "id": "taitaan-tempo-time-donmueang",
-      "name": "ไททาน และ TEMPO TIME Cafe ดอนเมือง",
-      "name_en": "TAITAAN Thai Table and Bar / TEMPO TIME Cafe",
-      "kind": "food",
-      "lat": null,
-      "lng": null,
-      "area": "ซอยเทิดราชัน 7 ดอนเมือง กรุงเทพฯ",
-      "open": null,
-      "close": null,
-      "why": "ร้านอาหารและคาเฟ่แลนด์มาร์กใหม่ เปิดตัว 19 ธ.ค. อินฟลูเอนเซอร์มาเช็กอินคนพูดถึงมาก",
-      "seen": "2026-12-30",
-      "source": "https://www.dailynews.co.th/news/6458177/"
-    },
-    {
-      "id": "somyot-khaotom-chokchai4",
-      "name": "สมยศ ข้าวต้มรอบดึก",
-      "kind": "food",
-      "lat": null,
-      "lng": null,
-      "area": "โชคชัย 4 ซอย 72 ลาดพร้าว กรุงเทพฯ",
-      "open": "16:00",
-      "close": null,
-      "why": "ร้านข้าวต้มเปิดช่วงเย็นถึงดึก ติดรางวัล LINE MAN Wongnai Users' Choice 2026",
-      "seen": "2027-01-01",
-      "source": "https://www.wongnai.com/users-choice?regions=9681"
-    },
-    {
-      "id": "duck-noodle-house-talat-noi",
-      "name": "Duck Noodle House ตลาดน้อย",
-      "name_en": "Duck Noodle House",
-      "kind": "food",
-      "lat": null,
-      "lng": null,
-      "area": "ตลาดน้อย กรุงเทพฯ",
-      "open": null,
-      "close": null,
-      "why": "ร้านน้องใหม่ติดมิชลิน Bib Gourmand 2027 คนสายกินแห่ไปชิม",
-      "seen": "2027-01-02",
-      "source": "https://www.nationthailand.com/life/food/40073055"
-    }
-  ]
+ "updated": "2027-01-02T17:10:00+07:00",
+ "places": [
+  {
+   "id": "jeh-o-chula",
+   "name": "เจ๊โอว จุฬาฯ",
+   "kind": "food",
+   "lat": 13.74254,
+   "lng": 100.52251,
+   "area": "สามย่าน จุฬาฯ กรุงเทพฯ",
+   "open": "17:00",
+   "close": "01:00",
+   "why": "ร้านเปิดดึกที่ได้ป้ายมิชลิน Bib Gourmand",
+   "seen": "2026-12-21",
+   "source": "https://www.timeout.com/bangkok/restaurants/late-night-restaurants-in-bangkok"
+  },
+  {
+   "id": "save-one-go-bangna",
+   "name": "ตลาดเซฟวันโก บางนา",
+   "name_en": "Save One Go Bangna",
+   "kind": "market",
+   "lat": null,
+   "lng": null,
+   "area": "บางนา กรุงเทพฯ",
+   "open": null,
+   "close": null,
+   "why": "ตลาดนัดกลางคืนไลฟ์สไตล์ที่ไวรัลจากอินฟลูเอนเซอร์ คนแห่เช็กอินจนรถติด",
+   "seen": "2026-12-21",
+   "source": "https://www.thairath.co.th/money/business_marketing/trends/2911685"
+  },
+  {
+   "id": "taitaan-tempo-time-donmueang",
+   "name": "ไททาน และ TEMPO TIME Cafe ดอนเมือง",
+   "name_en": "TAITAAN Thai Table and Bar / TEMPO TIME Cafe",
+   "kind": "food",
+   "lat": null,
+   "lng": null,
+   "area": "ซอยเทิดราชัน 7 ดอนเมือง กรุงเทพฯ",
+   "open": null,
+   "close": null,
+   "why": "ร้านอาหารและคาเฟ่แลนด์มาร์กใหม่ เปิดตัว 19 ธ.ค. อินฟลูเอนเซอร์มาเช็กอินคนพูดถึงมาก",
+   "seen": "2026-12-30",
+   "source": "https://www.dailynews.co.th/news/6458177/"
+  },
+  {
+   "id": "somyot-khaotom-chokchai4",
+   "name": "สมยศ ข้าวต้มรอบดึก",
+   "kind": "food",
+   "lat": null,
+   "lng": null,
+   "area": "โชคชัย 4 ซอย 72 ลาดพร้าว กรุงเทพฯ",
+   "open": "16:00",
+   "close": null,
+   "why": "ร้านข้าวต้มเปิดช่วงเย็นถึงดึก ติดรางวัล LINE MAN Wongnai Users' Choice 2026",
+   "seen": "2027-01-01",
+   "source": "https://www.wongnai.com/users-choice?regions=9681"
+  },
+  {
+   "id": "duck-noodle-house-talat-noi",
+   "name": "Duck Noodle House ตลาดน้อย",
+   "name_en": "Duck Noodle House",
+   "kind": "food",
+   "lat": 13.72038,
+   "lng": 100.55609,
+   "area": "ตลาดน้อย กรุงเทพฯ",
+   "open": null,
+   "close": null,
+   "why": "ร้านน้องใหม่ติดมิชลิน Bib Gourmand 2027 คนสายกินแห่ไปชิม",
+   "seen": "2027-01-02",
+   "source": "https://www.nationthailand.com/life/food/40073055",
+   "geo": "nominatim"
+  }
+ ]
 }
